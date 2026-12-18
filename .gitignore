@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OS and apps
+.vscode/
+.vscode/*
+.DS_Store
